@@ -27,5 +27,5 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: [{ media: "(prefers-color-scheme: light)", color: "#F8FAF8" }, { media: "(prefers-color-scheme: dark)", color: "#101A16" }], colorScheme: "light dark" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en" suppressHydrationWarning className={`${manrope.variable} ${dmSans.variable}`}><head><script dangerouslySetInnerHTML={{ __html: themeBootstrap }}/></head><body><SiteLayout>{children}</SiteLayout></body></html>;
+  return <html lang="en" suppressHydrationWarning className={`${manrope.variable} ${dmSans.variable}`}><head><script dangerouslySetInnerHTML={{ __html: themeBootstrap }}/><script src="https://webphone.balti.chatup.ch/c2c.js" data-widget="wg_ef2a552db8181abb9415ad2c" async></script></head><body><SiteLayout>{children}</SiteLayout></body></html>;
 }
